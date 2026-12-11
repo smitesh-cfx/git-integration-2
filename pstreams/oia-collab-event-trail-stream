@@ -1,0 +1,24 @@
+{
+  "name": "oia-collab-event-trail-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "_mappings": {
+      "properties": {
+        "event_received": {
+          "type": "date"
+        },
+        "response_received": {
+          "type": "date"
+        },
+        "elapse_time": {
+          "type": "double"
+        }
+      }
+    },
+    "retention_days": 30,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-7374f895-oia-collab-event-trail-stream"
+}

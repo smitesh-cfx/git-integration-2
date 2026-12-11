@@ -1,0 +1,10 @@
+{
+  "name": "oia-ingestion-failures",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-17a4aee5-oia-ingestion-failures"
+}

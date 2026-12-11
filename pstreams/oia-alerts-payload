@@ -1,0 +1,43 @@
+{
+  "name": "oia-alerts-payload",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "_mappings": {
+      "properties": {
+        "a_cleared_ts": {
+          "type": "date"
+        },
+        "a_clearreceivedat_ts": {
+          "type": "date"
+        },
+        "a_created_ts": {
+          "type": "date"
+        },
+        "a_raisedreceivedat_ts": {
+          "type": "date"
+        },
+        "a_source_payload": {
+          "index": false,
+          "type": "text"
+        },
+        "a_source_payload_compressed": {
+          "type": "boolean"
+        },
+        "a_sourceeventreceivedat_ts": {
+          "type": "date"
+        },
+        "a_updated_ts": {
+          "type": "date"
+        }
+      }
+    },
+    "case_insensitive": true,
+    "default_values": {},
+    "unique_keys": [
+      "a_id"
+    ]
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-e1e89edb-oia-alerts-payload"
+}

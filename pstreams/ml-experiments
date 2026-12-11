@@ -1,0 +1,15 @@
+{
+  "name": "ml-experiments",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "experimentId"
+    ],
+    "computed_columns": {},
+    "retention_days": 365,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-5cc546a0-ml-experiments"
+}

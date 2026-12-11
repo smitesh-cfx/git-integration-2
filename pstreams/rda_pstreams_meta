@@ -1,0 +1,22 @@
+{
+  "name": "rda_pstreams_meta",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "name"
+    ],
+    "flatten_json": false,
+    "_mappings": {
+      "properties": {
+        "saved_time": {
+          "type": "date"
+        }
+      }
+    }
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream 'rda_pstreams_meta' for internal operations",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-06ed206d-rda_pstreams_meta"
+}

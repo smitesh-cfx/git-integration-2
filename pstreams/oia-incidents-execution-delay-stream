@@ -1,0 +1,16 @@
+{
+  "name": "oia-incidents-execution-delay-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "projectid",
+      "incidentid",
+      "teamid"
+    ],
+    "retention_days": 30,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-73d7ac8d-oia-incidents-execution-delay-stream"
+}

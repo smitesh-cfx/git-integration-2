@@ -1,0 +1,11 @@
+folder: Default
+name: teamincidents-to-stream
+description: ''
+data_path: draft-pipelines/data/teamincidents-to-stream/2026.12.11.1/data.json
+usecase: ''
+category: null
+sources: []
+artifacts: []
+version: 2026.12.11.1
+file_type: json
+checksum: c81c8778

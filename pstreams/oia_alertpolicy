@@ -1,0 +1,33 @@
+{
+  "name": "oia_alertpolicy",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "_mappings": {
+      "properties": {
+        "createdat": {
+          "type": "date"
+        },
+        "disableat": {
+          "type": "date"
+        },
+        "enableat": {
+          "type": "date"
+        },
+        "repeatendsat": {
+          "type": "date"
+        },
+        "updatedat": {
+          "type": "date"
+        }
+      }
+    },
+    "case_insensitive": true,
+    "default_values": {},
+    "unique_keys": [
+      "id"
+    ]
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-9c917c2b-oia_alertpolicy"
+}

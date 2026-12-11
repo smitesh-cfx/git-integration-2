@@ -1,0 +1,149 @@
+{
+  "name": "oia-alert-enriched-attribute",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "_mappings": {
+      "properties": {
+        "attributeconfig": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "attributename": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "createdat": {
+          "type": "date"
+        },
+        "createdby": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "customerid": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "datatype": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "defaultvalue": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "description": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "filterable": {
+          "type": "boolean"
+        },
+        "id": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "includeindelta": {
+          "type": "boolean"
+        },
+        "isprimarykey": {
+          "type": "boolean"
+        },
+        "isreportable": {
+          "type": "boolean"
+        },
+        "label": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "policyattribute": {
+          "type": "boolean"
+        },
+        "projectid": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "rolluptoincident": {
+          "type": "boolean"
+        },
+        "sourcesystemid": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "sourcesystemname": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        },
+        "updatedat": {
+          "type": "date"
+        },
+        "updatedby": {
+          "fields": {
+            "keyword": {
+              "type": "keyword"
+            }
+          },
+          "type": "text"
+        }
+      }
+    },
+    "case_insensitive": true,
+    "default_values": {},
+    "drop_columns": [],
+    "unique_keys": [
+      "projectid",
+      "attributename",
+      "sourcesystemid"
+    ]
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-029daf4e-oia-alert-enriched-attribute"
+}

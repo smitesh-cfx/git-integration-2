@@ -1,0 +1,18 @@
+{
+  "name": "rda_alert_state_management_data",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "type",
+      "name",
+      "md5",
+      "clear_timestamp"
+    ],
+    "retention_days": 365
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream storing alert state management data including alert type, name, md5 hash, state transitions, clear_timestamp, and state history for alert lifecycle tracking",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-d94033a4-rda_alert_state_management_data"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "rda_system_pod_logs",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "timestamp": "timestamp",
+    "ism": {
+      "rollover": {
+        "min_index_age": "1d"
+      },
+      "delete": {
+        "min_index_age": "3d"
+      }
+    }
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream capturing service process log records, including timestamp, level, message, logger, pod_id, pod_type, pod_group, hostname, and service name, when the logging config enables the pstream handler",
+  "index_name": "admin-c4f99ef3e78f4f409fddea8bcc203f7b-stream-5f2d8c14-rda_system_pod_logs",
+  "index_template": "index_template_rollover_alias.json",
+  "ism_policy_template": "ism_policy_hot_rollover_delete.json",
+  "index_alias_template": "index_alias.json"
+}

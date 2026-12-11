@@ -1,0 +1,11 @@
+folder: Default
+name: vrops-enrichment
+description: ''
+data_path: draft-pipelines/data/vrops-enrichment/2026.12.11.1/data.json
+usecase: ''
+category: null
+sources: []
+artifacts: []
+version: 2026.12.11.1
+file_type: json
+checksum: f36e0533

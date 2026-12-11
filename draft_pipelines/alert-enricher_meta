@@ -1,0 +1,11 @@
+folder: Default
+name: alert-enricher
+description: ''
+data_path: draft-pipelines/data/alert-enricher/2026.12.11.1/data.json
+usecase: ''
+category: enrichment-pipeline
+sources: []
+artifacts: []
+version: 2026.12.11.1
+file_type: json
+checksum: f65599bd

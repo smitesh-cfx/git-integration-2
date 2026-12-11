@@ -1,0 +1,15 @@
+{
+  "name": "rda_oia_incident_external_url_stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "short_id"
+    ],
+    "retention_days": 30
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream storing OIA incident external URL references and mappings for linking incidents to external ticketing systems and incident management platforms",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-658ff997-rda_oia_incident_external_url_stream"
+}

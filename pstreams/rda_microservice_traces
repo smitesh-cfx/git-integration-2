@@ -1,0 +1,13 @@
+{
+  "name": "rda_microservice_traces",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "retention_days": 1,
+    "timestamp": "timestamp"
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream capturing inter-service communication traces including source service, destination service, request_type, subject_type (auto/direct), timeout, duration_millis, and status for distributed tracing",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-7a90f72e-rda_microservice_traces"
+}

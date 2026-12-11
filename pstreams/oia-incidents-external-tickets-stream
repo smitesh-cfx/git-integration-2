@@ -1,0 +1,24 @@
+{
+  "name": "oia-incidents-external-tickets-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "project_id",
+      "incident_id",
+      "team_id",
+      "collab_type"
+    ],
+    "_mappings": {
+      "properties": {
+        "shared_time": {
+          "type": "date"
+        }
+      }
+    },
+    "retention_days": 30,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-de95174e-oia-incidents-external-tickets-stream"
+}

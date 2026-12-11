@@ -1,0 +1,11 @@
+folder: Default
+name: oia_tools_diagnostic_traceroute
+description: ''
+data_path: draft-pipelines/data/oia_tools_diagnostic_traceroute/2026.12.11.1/data.json
+usecase: ''
+category: null
+sources: []
+artifacts: []
+version: 2026.12.11.1
+file_type: json
+checksum: 2e1d5be0

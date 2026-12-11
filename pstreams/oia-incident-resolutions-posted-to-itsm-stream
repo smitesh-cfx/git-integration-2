@@ -1,0 +1,15 @@
+{
+  "name": "oia-incident-resolutions-posted-to-itsm-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "projectid",
+      "incidentid"
+    ],
+    "retention_days": 30,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-23332605-oia-incident-resolutions-posted-to-itsm-stream"
+}

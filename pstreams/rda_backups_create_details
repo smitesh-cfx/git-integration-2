@@ -1,0 +1,18 @@
+{
+  "name": "rda_backups_create_details",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "name",
+      "version",
+      "artifact_type",
+      "artifact_name"
+    ],
+    "retention_days": 30
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream storing per-artifact backup create rows. Unique key is name, version, artifact_type, and artifact_name.",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-c3763da3-rda_backups_create_details"
+}

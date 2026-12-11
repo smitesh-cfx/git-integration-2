@@ -1,0 +1,15 @@
+{
+  "name": "rda_system_feature_usage",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "_settings": {
+      "number_of_shards": 1
+    },
+    "retention_days": 31
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream tracking UI and Studio feature usage metrics with user_id, feature_type, feature name, category (ui/studio), and count for analytics",
+  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-d3b5dd5a-rda_system_feature_usage"
+}
