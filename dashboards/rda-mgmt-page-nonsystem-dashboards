@@ -135,7 +135,7 @@
             "dashboard_type"
           ],
           "type": "int",
-          "widget_id": "edcfdb9c"
+          "widget_id": "a35120c6"
         },
         {
           "title": "Dashboards",
@@ -709,7 +709,7 @@
             "dashboard_type"
           ],
           "type": "int",
-          "widget_id": "edcfdb9c"
+          "widget_id": "a35120c6"
         },
         {
           "title": "Dashboards",

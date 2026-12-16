@@ -3,7 +3,7 @@
   "label": "RDA Artifacts in GitHub",
   "is_template": true,
   "description": "RDA Artifacts in GitHub",
-  "version": "23.11.7.1",
+  "version": "26.12.16.1",
   "enabled": true,
   "dashboard_type": "dashboard",
   "dashboard_folder": "System",
@@ -76,7 +76,7 @@
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "github_push_details",
-          "widget_id": "d256ec67"
+          "widget_id": "fadf3001"
         },
         {
           "title": "RDA artifacts in GitHub",
@@ -114,6 +114,24 @@
           },
           "actions": [
             {
+              "permission": "rda:github:add",
+              "title": "Configure",
+              "type": "POPUP_FORM",
+              "selectionType": "NONE",
+              "identifier": "saas-service-action:git-configure",
+              "api-endpoint": {
+                "service-name": "saas-reports",
+                "methodName": "getForm",
+                "stringified-params": true,
+                "parse-output": false,
+                "params": [
+                  {
+                    "formId": "rda.saas.git.configure"
+                  }
+                ]
+              }
+            },
+            {
               "permission": "rda:github:push",
               "title": "Push Now",
               "type": "POPUP_FORM",
@@ -144,7 +162,7 @@
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "github_push_details",
-          "widget_id": "d256ec67"
+          "widget_id": "fadf3001"
         },
         {
           "title": "RDA artifacts in GitHub",
@@ -181,6 +199,24 @@
             }
           },
           "actions": [
+            {
+              "permission": "rda:github:add",
+              "title": "Configure",
+              "type": "POPUP_FORM",
+              "selectionType": "NONE",
+              "identifier": "saas-service-action:git-configure",
+              "api-endpoint": {
+                "service-name": "saas-reports",
+                "methodName": "getForm",
+                "stringified-params": true,
+                "parse-output": false,
+                "params": [
+                  {
+                    "formId": "rda.saas.git.configure"
+                  }
+                ]
+              }
+            },
             {
               "permission": "rda:github:push",
               "title": "Push Now",

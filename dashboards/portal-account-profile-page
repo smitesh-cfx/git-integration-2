@@ -1,0 +1,54 @@
+{
+  "name": "portal-account-profile-page",
+  "label": "Profile",
+  "description": "Profile Page",
+  "enabled": true,
+  "dashboard_type": "template",
+  "showTitle": true,
+  "title": "Profile",
+  "template_variables": {
+    "USER_ID": {
+      "contextId": "USER_ID"
+    },
+    "ENV_APP_TYPE": {
+      "contextId": "ENV_APP_TYPE"
+    }
+  },
+  "dashboard_folder": "System",
+  "dashboard_style": "auto",
+  "dashboard_filters": {
+    "time_filter": false
+  },
+  "dashboard_sections": [
+    {
+      "title": "Profile",
+      "show_filter": false,
+      "widgets": [
+        {
+          "title": "Profile",
+          "widget_type": "portal_html",
+          "widget_template": "saas/my_account/Profile",
+          "height": 10,
+          "min_width": 12,
+          "widget_id": "b7e4c2a1"
+        }
+      ]
+    }
+  ],
+  "pstream_dashboards": [
+    {
+      "title": "Profile",
+      "show_filter": false,
+      "widgets": [
+        {
+          "title": "Profile",
+          "widget_type": "portal_html",
+          "widget_template": "saas/my_account/Profile",
+          "height": 10,
+          "min_width": 12,
+          "widget_id": "b7e4c2a1"
+        }
+      ]
+    }
+  ]
+}

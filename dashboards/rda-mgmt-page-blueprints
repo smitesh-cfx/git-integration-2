@@ -329,7 +329,7 @@
               "type": "GO_TO_APP_STATE"
             }
           ],
-          "widget_id": "3b0bf346"
+          "widget_id": "7e876d44"
         },
         {
           "title": "Deployed Blueprints",
@@ -629,7 +629,7 @@
               "type": "GO_TO_APP_STATE"
             }
           ],
-          "widget_id": "3b0bf346"
+          "widget_id": "7e876d44"
         },
         {
           "title": "Deployed Blueprints",

@@ -22,5 +22,5 @@
   },
   "status": "Running",
   "description": "System-defined persistent stream storing RDA pack metadata including pack id, version, description, activated_customers count, pack configuration, and pack deployment information",
-  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-994f00a8-rda_packs_meta"
+  "index_name": "29550183df164d27b8c567de01a62756-stream-994f00a8-rda_packs_meta"
 }

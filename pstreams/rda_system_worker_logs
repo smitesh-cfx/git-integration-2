@@ -9,5 +9,5 @@
   },
   "status": "Running",
   "description": "System-defined persistent stream capturing worker pod log messages and events for debugging and operational monitoring",
-  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-44c64cae-rda_system_worker_logs"
+  "index_name": "29550183df164d27b8c567de01a62756-stream-44c64cae-rda_system_worker_logs"
 }

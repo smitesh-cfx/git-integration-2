@@ -109,7 +109,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "a1ae917c"
+          "widget_id": "1dfbf102"
         },
         {
           "title": "1 Day Ago",
@@ -136,7 +136,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "eb925d83"
+          "widget_id": "da18b4f2"
         },
         {
           "title": "Today (Since 12am UTC)",
@@ -163,7 +163,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "ab6f411b"
+          "widget_id": "f275ac59"
         },
         {
           "title": "Top Artifacts",
@@ -251,7 +251,7 @@
               }
             ]
           },
-          "widget_id": "eb6aeb13"
+          "widget_id": "c269c288"
         },
         {
           "title": "Top Artifacts",
@@ -295,7 +295,7 @@
               }
             ]
           },
-          "widget_id": "d0fe97a5"
+          "widget_id": "277bc165"
         },
         {
           "title": "Top Artifacts",
@@ -339,7 +339,7 @@
               }
             ]
           },
-          "widget_id": "1c63ef7b"
+          "widget_id": "44c4e790"
         }
       ]
     }
@@ -409,7 +409,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "a1ae917c"
+          "widget_id": "1dfbf102"
         },
         {
           "title": "1 Day Ago",
@@ -436,7 +436,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "eb925d83"
+          "widget_id": "da18b4f2"
         },
         {
           "title": "Today (Since 12am UTC)",
@@ -463,7 +463,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "ab6f411b"
+          "widget_id": "f275ac59"
         },
         {
           "title": "Top Artifacts",
@@ -551,7 +551,7 @@
               }
             ]
           },
-          "widget_id": "eb6aeb13"
+          "widget_id": "c269c288"
         },
         {
           "title": "Top Artifacts",
@@ -595,7 +595,7 @@
               }
             ]
           },
-          "widget_id": "d0fe97a5"
+          "widget_id": "277bc165"
         },
         {
           "title": "Top Artifacts",
@@ -639,7 +639,7 @@
               }
             ]
           },
-          "widget_id": "1c63ef7b"
+          "widget_id": "44c4e790"
         }
       ]
     }

@@ -7,7 +7,7 @@
   "dashboard_style": "auto",
   "dashboard_type": "template",
   "dashboard_folder": "System",
-  "version": "26.12.08.1",
+  "version": "26.02.05.1",
   "template_variables": {
     "CUST_TAG": {
       "contextId": "customerTag"
@@ -43,7 +43,7 @@
               "customer_tags": "{{ CUSTOMER_TAGS }}"
             }
           },
-          "widget_id": "b9dbe81e"
+          "widget_id": "3355aa87"
         }
       ]
     }
@@ -83,7 +83,7 @@
               "customer_tags": "{{ CUSTOMER_TAGS }}"
             }
           },
-          "widget_id": "b9dbe81e"
+          "widget_id": "3355aa87"
         }
       ]
     }

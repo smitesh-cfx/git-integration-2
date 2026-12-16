@@ -14,15 +14,9 @@
       "icon": "remedial.svg"
     },
     {
-      "name": "portal-account-edit-profile-page",
-      "label": "Edit Profile",
+      "name": "portal-account-profile-page",
+      "label": "Profile",
       "icon": "customer.svg"
-    },
-    {
-      "name": "portal-account-change-password-page",
-      "label": "Change Password",
-      "icon": "credentials.svg",
-      "context_filter": "ENV_APP_TYPE != 'saas'"
     },
     {
       "name": "portal-account-api-access-page",

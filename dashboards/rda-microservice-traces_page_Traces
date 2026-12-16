@@ -116,7 +116,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "bf918e75"
+          "widget_id": "6f7763cd"
         },
         {
           "title": "By Status",
@@ -138,7 +138,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "764c3058"
+          "widget_id": "93b19120"
         },
         {
           "title": "Service Topology",
@@ -231,7 +231,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "d936a7a2"
+          "widget_id": "357541e7"
         }
       ]
     }
@@ -305,7 +305,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "bf918e75"
+          "widget_id": "6f7763cd"
         },
         {
           "title": "By Status",
@@ -327,7 +327,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "764c3058"
+          "widget_id": "93b19120"
         },
         {
           "title": "Service Topology",
@@ -420,7 +420,7 @@
           "column": "duration",
           "agg": "value_count",
           "type": "int",
-          "widget_id": "d936a7a2"
+          "widget_id": "357541e7"
         }
       ]
     }

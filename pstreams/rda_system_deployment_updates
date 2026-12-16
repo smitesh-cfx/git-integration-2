@@ -11,5 +11,5 @@
   },
   "status": "Running",
   "description": "System-defined persistent stream recording service blueprint deployment events including deployment_id, deployment_name, deployment_type, job status, severity (INFO/ERROR), and activity messages",
-  "index_name": "c4f99ef3e78f4f409fddea8bcc203f7b-stream-c74c5382-rda_system_deployment_updates"
+  "index_name": "29550183df164d27b8c567de01a62756-stream-c74c5382-rda_system_deployment_updates"
 }

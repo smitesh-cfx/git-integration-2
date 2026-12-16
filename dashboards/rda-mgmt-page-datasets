@@ -135,7 +135,7 @@
             "format"
           ],
           "type": "int",
-          "widget_id": "da5cc1fc"
+          "widget_id": "85e05e7b"
         },
         {
           "title": "Datasets",
@@ -454,7 +454,7 @@
             "format"
           ],
           "type": "int",
-          "widget_id": "da5cc1fc"
+          "widget_id": "85e05e7b"
         },
         {
           "title": "Datasets",

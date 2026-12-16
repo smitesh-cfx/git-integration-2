@@ -56,7 +56,7 @@
         {
           "widget_type": "label",
           "label": "<div style='text-align:center;width:100%;'><h1 style='color:#03a9f4;'> Snapshots are deprecated. Please use Backups page. </h1></div>",
-          "widget_id": "a6fa0386"
+          "widget_id": "b0260ea9"
         },
         {
           "title": "Snapshots",
@@ -100,6 +100,24 @@
             }
           },
           "actions": [
+            {
+              "title": "Convert to Backup",
+              "type": "POPUP_FORM",
+              "selectionType": "NONE",
+              "permission": "rda:dataset:export",
+              "identifier": "rda.snapshot.converttobackup",
+              "api-endpoint": {
+                "service-name": "saas-reports",
+                "methodName": "getForm",
+                "stringified-params": true,
+                "parse-output": false,
+                "params": [
+                  {
+                    "formId": "rda.saas.converttobackup.snapshot"
+                  }
+                ]
+              }
+            },
             {
               "permission": "rda:dataset:view",
               "appName": "user-dashboard/rda_system_single_snapshot_details",
@@ -178,7 +196,7 @@
         {
           "widget_type": "label",
           "label": "<div style='text-align:center;width:100%;'><h1 style='color:#03a9f4;'> Snapshots are deprecated. Please use Backups page. </h1></div>",
-          "widget_id": "a6fa0386"
+          "widget_id": "b0260ea9"
         },
         {
           "title": "Snapshots",
@@ -222,6 +240,24 @@
             }
           },
           "actions": [
+            {
+              "title": "Convert to Backup",
+              "type": "POPUP_FORM",
+              "selectionType": "NONE",
+              "permission": "rda:dataset:export",
+              "identifier": "rda.snapshot.converttobackup",
+              "api-endpoint": {
+                "service-name": "saas-reports",
+                "methodName": "getForm",
+                "stringified-params": true,
+                "parse-output": false,
+                "params": [
+                  {
+                    "formId": "rda.saas.converttobackup.snapshot"
+                  }
+                ]
+              }
+            },
             {
               "permission": "rda:dataset:view",
               "appName": "user-dashboard/rda_system_single_snapshot_details",

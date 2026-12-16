@@ -141,7 +141,7 @@
               "type": "GO_TO_APP_STATE"
             }
           ],
-          "widget_id": "cedecee0",
+          "widget_id": "1acec49c",
           "extra_filter": "from_artifact_type is '{{ARTIFACT_TYPE}}' and from_artifact_name is '{{ARTIFACT_NAME}}'"
         }
       ]
@@ -269,7 +269,7 @@
               "type": "GO_TO_APP_STATE"
             }
           ],
-          "widget_id": "cedecee0",
+          "widget_id": "1acec49c",
           "extra_filter": "from_artifact_type is '{{ARTIFACT_TYPE}}' and from_artifact_name is '{{ARTIFACT_NAME}}'"
         }
       ]

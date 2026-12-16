@@ -91,7 +91,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "3386dded"
+          "widget_id": "ad38f20e"
         },
         {
           "title": "1 Day Ago",
@@ -108,7 +108,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "df519eef"
+          "widget_id": "59ffdc0f"
         },
         {
           "title": "Today (Since 12am UTC)",
@@ -125,7 +125,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "9c2536f6"
+          "widget_id": "d0967f95"
         },
         {
           "title": "Top Pipelines",
@@ -193,7 +193,7 @@
               }
             ]
           },
-          "widget_id": "2a97de8b"
+          "widget_id": "05f9931e"
         },
         {
           "title": "Top Pipelines",
@@ -227,7 +227,7 @@
               }
             ]
           },
-          "widget_id": "3f803009"
+          "widget_id": "568a2e8b"
         },
         {
           "title": "Top Pipelines",
@@ -261,7 +261,7 @@
               }
             ]
           },
-          "widget_id": "5994a181"
+          "widget_id": "e61b60f2"
         },
         {
           "title": "Top Errors",
@@ -295,7 +295,7 @@
               }
             ]
           },
-          "widget_id": "8039ca51"
+          "widget_id": "2e2359db"
         },
         {
           "title": "Top Errors",
@@ -329,7 +329,7 @@
               }
             ]
           },
-          "widget_id": "d852c964"
+          "widget_id": "54067851"
         },
         {
           "title": "Top Errors",
@@ -363,7 +363,7 @@
               }
             ]
           },
-          "widget_id": "cc234f37"
+          "widget_id": "09e1cd7e"
         },
         {
           "title": "Top Errors",
@@ -397,7 +397,7 @@
               }
             ]
           },
-          "widget_id": "1ece8f4a"
+          "widget_id": "ebe9356f"
         }
       ]
     }
@@ -447,7 +447,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "3386dded"
+          "widget_id": "ad38f20e"
         },
         {
           "title": "1 Day Ago",
@@ -464,7 +464,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "df519eef"
+          "widget_id": "59ffdc0f"
         },
         {
           "title": "Today (Since 12am UTC)",
@@ -481,7 +481,7 @@
           "column": "count_",
           "agg": "sum",
           "type": "int",
-          "widget_id": "9c2536f6"
+          "widget_id": "d0967f95"
         },
         {
           "title": "Top Pipelines",
@@ -549,7 +549,7 @@
               }
             ]
           },
-          "widget_id": "2a97de8b"
+          "widget_id": "05f9931e"
         },
         {
           "title": "Top Pipelines",
@@ -583,7 +583,7 @@
               }
             ]
           },
-          "widget_id": "3f803009"
+          "widget_id": "568a2e8b"
         },
         {
           "title": "Top Pipelines",
@@ -617,7 +617,7 @@
               }
             ]
           },
-          "widget_id": "5994a181"
+          "widget_id": "e61b60f2"
         },
         {
           "title": "Top Errors",
@@ -651,7 +651,7 @@
               }
             ]
           },
-          "widget_id": "8039ca51"
+          "widget_id": "2e2359db"
         },
         {
           "title": "Top Errors",
@@ -685,7 +685,7 @@
               }
             ]
           },
-          "widget_id": "d852c964"
+          "widget_id": "54067851"
         },
         {
           "title": "Top Errors",
@@ -719,7 +719,7 @@
               }
             ]
           },
-          "widget_id": "cc234f37"
+          "widget_id": "09e1cd7e"
         },
         {
           "title": "Top Errors",
@@ -753,7 +753,7 @@
               }
             ]
           },
-          "widget_id": "1ece8f4a"
+          "widget_id": "ebe9356f"
         }
       ]
     }
